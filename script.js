@@ -1,12 +1,12 @@
 function numero() {
     const num = parseInt(document.getElementById("num").value);
-    const p = document.getElementById("semana");
+    const p = document.getElementById("dia");
 
-    let n = num >= 1 && num <= 7 ? num : null;
+    let valido = num >= 1 && num <= 7 ? true : false;
 
-    if (num != null) {
+    if (valido) {
         var dia;
-        switch (n) {
+        switch (num) {
             case 1:
                 dia = "Domingo"
                 break;
